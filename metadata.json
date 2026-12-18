@@ -1,0 +1,6 @@
+{
+  "name": "Apex Circuit",
+  "description": "A 3D alpine circuit car racing game with PC keyboard controls, drift nitro boost, AI rivals, and procedural Web Audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
